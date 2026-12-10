@@ -1,35 +1,12 @@
-# Dockerfile minimaliste pour Coolify
 FROM node:22-slim
 WORKDIR /app
-
-# curl pour le healthcheck ; nettoie le cache apt pour réduire l'image
-RUN apt-get update \
- && apt-get install -y --no-install-recommends curl \
- && rm -rf /var/lib/apt/lists/*
-
-# Polices Poppins (servies par l'app) — installation isolée
-RUN mkdir -p /app/fonts \
- && cd /app/fonts \
- && npm init -y \
- && npm install --no-audit --no-fund @fontsource/poppins
-
-# Dépendances applicatives (pg pour PostgreSQL, redis pour le cache optionnel)
-COPY package.json /app/package.json
-RUN npm install --no-audit --no-fund --omit=dev
-
-# Code applicatif (copié depuis le contexte de build)
-COPY server.mjs /app/server.mjs
-COPY index.html /app/index.html
-
-ENV NODE_NO_WARNINGS=1 PORT=3000
-
-# Validation syntaxique au build
-RUN node --check /app/server.mjs
-
+COPY package.json package-lock.json ./
+RUN npm ci --omit=dev --no-audit --no-fund
+COPY server.mjs index.html ./
+ENV NODE_ENV=production NODE_NO_WARNINGS=1 PORT=3000 TZ=Africa/Algiers
+RUN node --check server.mjs
 VOLUME /data
 EXPOSE 3000
-
-HEALTHCHECK --interval=30s --timeout=5s --start-period=15s \
-  CMD curl -fs http://localhost:3000/health || exit 1
-
-CMD ["node", "/app/server.mjs"]
+HEALTHCHECK --interval=30s --timeout=5s --start-period=40s \
+  CMD node -e "fetch('http://localhost:'+process.env.PORT+'/health').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))"
+CMD ["node", "server.mjs"]
