@@ -1,0 +1,20 @@
+{
+  "name": "crm-n8n",
+  "version": "2.0.0",
+  "description": "CRM avec dashboard n8n (nœuds + archivages), mémoire IA PostgreSQL/Redis, logo et animations",
+  "private": true,
+  "type": "module",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs",
+    "check": "node --check server.mjs"
+  },
+  "dependencies": {
+    "pg": "^8.13.1",
+    "redis": "^4.7.0"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT"
+}
