@@ -1,0 +1,16 @@
+{
+  "name": "crm-n8n",
+  "version": "1.0.0",
+  "description": "CRM léger avec dashboard n8n, mémoire IA et suivi des workflows",
+  "private": true,
+  "type": "module",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs",
+    "check": "node --check server.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT"
+}
