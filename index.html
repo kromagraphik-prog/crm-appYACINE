@@ -1,0 +1,352 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CRM</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"><style>:root{--bg:#f7f8fa;--sf:#fff;--sf2:#fbfbfd;--line:#eceef3;--line2:#e2e5ed;--tx:#0f172a;--mu:#64748b;--mu2:#94a3b8;--ac:#4f46e5;--ac2:#eef2ff;--ac3:#6366f1;--ok:#059669;--okb:#ecfdf5;--er:#dc2626;--erb:#fef2f2;--wa:#d97706;--wab:#fffbeb;--in:#2563eb;--inb:#eff6ff;--sh:0 1px 2px rgba(15,23,42,.04),0 1px 3px rgba(15,23,42,.06);--sh2:0 4px 12px rgba(15,23,42,.06),0 2px 4px rgba(15,23,42,.04);--shd:0 1px 2px rgba(15,23,42,.04);--r:10px;--r2:14px;--r3:18px;--sb:248px;color-scheme:light}[data-theme=dark]{--bg:#0b0f1a;--sf:#131826;--sf2:#171c2c;--line:#1f2738;--line2:#2a3346;--tx:#e6e8ee;--mu:#94a3b8;--mu2:#64748b;--ac:#6366f1;--ac2:#1e2440;--ac3:#818cf8;--ok:#10b981;--okb:#0a2018;--er:#f87171;--erb:#2a1010;--wa:#fbbf24;--wab:#2a1e08;--in:#60a5fa;--inb:#0e1a2e;--sh:0 1px 2px rgba(0,0,0,.3);--sh2:0 4px 16px rgba(0,0,0,.4);--shd:0 1px 2px rgba(0,0,0,.3)}*{box-sizing:border-box;margin:0;padding:0}html,body{height:100%}body{font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--tx);font-size:14px;line-height:1.5;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;display:grid;grid-template-columns:var(--sb) 1fr;min-height:100vh}.mono{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:.82em}aside{background:var(--sf);border-right:1px solid var(--line);display:flex;flex-direction:column;position:sticky;top:0;height:100vh;padding:18px 14px;gap:6px;overflow-y:auto}.brand{display:flex;align-items:center;gap:11px;padding:4px 8px 16px}.brand i#lg{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;font-style:normal;font-weight:700;font-size:16px;color:#fff;background:linear-gradient(135deg,var(--ac),var(--ac3));box-shadow:0 4px 12px rgba(79,70,229,.3)}.brand span{font-weight:600;font-size:15px;letter-spacing:-.01em}#nav{flex:1;display:flex;flex-direction:column;gap:2px;margin-top:4px}#nav a,#setl{display:flex;align-items:center;gap:11px;padding:9px 11px;border-radius:8px;color:var(--mu);text-decoration:none;font-size:13.5px;font-weight:500;transition:all .15s ease;position:relative}#nav a:hover,#setl:hover{background:var(--sf2);color:var(--tx)}#nav a.on{background:var(--ac2);color:var(--ac)}#nav a.on::before{content:'';position:absolute;left:-14px;top:8px;bottom:8px;width:3px;border-radius:0 3px 3px 0;background:var(--ac)}#nav .sec{font-size:10.5px;font-weight:600;text-transform:uppercase;letter-spacing:.07em;color:var(--mu2);margin:14px 8px 4px;display:flex;align-items:center;justify-content:space-between}#nav .sec button{background:none;border:0;color:var(--mu);cursor:pointer;padding:2px;border-radius:5px;display:grid;place-items:center;width:20px;height:20px}#nav .sec button:hover{background:var(--sf2);color:var(--ac)}.ic{width:17px;height:17px;flex-shrink:0;stroke:currentColor;stroke-width:1.8;fill:none;stroke-linecap:round;stroke-linejoin:round}#nav a .ic{opacity:.85}.side-b{margin-top:auto;padding-top:10px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:4px}#setl{padding:9px 11px}.tg{display:flex;align-items:center;gap:10px;width:100%;padding:9px 11px;border-radius:8px;border:0;cursor:pointer;background:transparent;color:var(--mu);font-size:13px;font-weight:500;font-family:inherit;transition:all .15s}.tg:hover{background:var(--sf2);color:var(--tx)}.tg em{font-style:normal;flex:1}main#m{padding:0;min-width:0}.top{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding:24px 32px 18px;position:sticky;top:0;z-index:5;background:linear-gradient(to bottom,var(--bg) 70%,transparent);backdrop-filter:blur(8px)}.top h2{font-size:20px;font-weight:600;letter-spacing:-.02em}.top p{color:var(--mu);font-size:13px;margin-top:2px}.act{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.pg{padding:0 32px 48px;display:flex;flex-direction:column;gap:16px;max-width:1400px}button,.p{display:inline-flex;align-items:center;gap:6px;padding:8px 13px;border-radius:8px;border:1px solid var(--line2);background:var(--sf);color:var(--tx);font-size:13px;font-weight:500;cursor:pointer;font-family:inherit;transition:all .15s;white-space:nowrap}button:hover{background:var(--sf2);border-color:var(--mu2)}.p{background:var(--ac);border-color:var(--ac);color:#fff;box-shadow:0 1px 2px rgba(79,70,229,.2),0 4px 12px rgba(79,70,229,.18)}.p:hover{background:var(--ac3);border-color:var(--ac3)}.s{padding:6px 10px;font-size:12px;background:transparent;border-color:var(--line2)}.s:hover{background:var(--sf2)}.g{color:var(--er);border-color:transparent;background:transparent}.g:hover{background:var(--erb);color:var(--er)}.d{padding:6px;width:30px;height:30px;justify-content:center}.d .ic{width:15px;height:15px}.card{background:var(--sf);border:1px solid var(--line);border-radius:var(--r2);padding:20px;box-shadow:var(--sh);display:flex;flex-direction:column;gap:10px}.card.flush{padding:0;overflow:hidden}.card h3{font-size:14.5px;font-weight:600;letter-spacing:-.01em}.card .sub{color:var(--mu);font-size:12.5px;margin-top:-4px}.card .hd{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;border-bottom:1px solid var(--line)}.card .hd .sub{margin:0}.hd + .tw{border-radius:0 0 var(--r2) var(--r2)}.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.kpi{background:var(--sf);border:1px solid var(--line);border-radius:var(--r2);padding:16px 18px;display:flex;align-items:center;gap:14px;box-shadow:var(--sh)}.kpi .ico{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;background:var(--ac2);color:var(--ac);flex-shrink:0}.kpi .ico .ic{width:18px;height:18px}.kpi .ico.ok{background:var(--okb);color:var(--ok)}.kpi .ico.er{background:var(--erb);color:var(--er)}.kpi .ico.wa{background:var(--wab);color:var(--wa)}.kpi .ico.in{background:var(--inb);color:var(--in)}.kpi b{font-size:20px;font-weight:600;letter-spacing:-.02em;display:block;line-height:1.2}.kpi small{color:var(--mu);font-size:12px}.sk{background:linear-gradient(90deg,var(--sf) 25%,var(--sf2) 37%,var(--sf) 63%);background-size:400% 100%;animation:sk 1.4s ease infinite;border-radius:8px;height:14px}@keyframes sk{0%{background-position:100% 50%}100%{background-position:0 50%}}.g2{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.bar{display:flex;align-items:center;gap:12px;font-size:13px;padding:3px 0}.bar>span:first-child{flex-shrink:0;min-width:90px;color:var(--tx);font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.bar>div{flex:1;height:8px;background:var(--line);border-radius:99px;overflow:hidden}.bar>div>b{display:block;height:100%;background:linear-gradient(90deg,var(--ac),var(--ac3));border-radius:99px;transition:width .4s ease}.bar>span:last-child{flex-shrink:0;color:var(--mu);font-variant-numeric:tabular-nums;font-size:12px}.donut{display:flex;align-items:center;gap:20px;flex-wrap:wrap;justify-content:center}.donut svg{flex-shrink:0}.donut .lg{display:flex;flex-direction:column;gap:6px;font-size:12.5px}.donut .lg div{display:flex;align-items:center;gap:8px;color:var(--mu)}.donut .lg i{width:9px;height:9px;border-radius:3px}.donut .lg b{color:var(--tx);font-variant-numeric:tabular-nums}.row{display:flex;align-items:center;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:13px}.row:last-child{border-bottom:0}.row>span{flex:1;min-width:0}.row .mut,.mut{color:var(--mu);font-size:12px}.late{color:var(--er);font-size:12px;font-weight:500}.done{text-decoration:line-through;color:var(--mu2)}.empty{color:var(--mu2);text-align:center;padding:24px;font-size:13px}.tag{display:inline-block;padding:2px 8px;border-radius:6px;background:var(--ac2);color:var(--ac);font-size:11px;font-weight:500}.bd{display:inline-flex;align-items:center;padding:2px 9px;border-radius:99px;font-size:11.5px;font-weight:500;background:var(--line);color:var(--mu)}.bd.ok{background:var(--okb);color:var(--ok)}.bd.er{background:var(--erb);color:var(--er)}.bd.wa{background:var(--wab);color:var(--wa)}.bd.in{background:var(--inb);color:var(--in)}.bd.nd{background:var(--ac2);color:var(--ac)}.pb{display:inline-flex;align-items:center;gap:8px}.pb>b{display:block;width:60px;height:6px;background:var(--line);border-radius:99px;overflow:hidden}.pb>b>u{display:block;height:100%;background:var(--ok);border-radius:99px;text-decoration:none}.pb.bad>b>u{background:var(--wa)}.pb::after{content:attr(data-v)}.kb{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;align-items:start}.col{background:var(--sf2);border:1px solid var(--line);border-radius:var(--r2);padding:12px;min-height:120px}.col h4{font-size:12px;font-weight:600;color:var(--mu);text-transform:uppercase;letter-spacing:.04em;display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}.col h4 span{background:var(--sf);border:1px solid var(--line);border-radius:99px;padding:1px 8px;font-size:11px;color:var(--mu)}.op{background:var(--sf);border:1px solid var(--line);border-radius:10px;padding:11px;margin-bottom:8px;cursor:grab;box-shadow:var(--shd);transition:all .15s}.op:hover{box-shadow:var(--sh2);border-color:var(--line2)}.op b{display:block;font-size:13px;font-weight:600;margin-bottom:3px}.op small{display:block;color:var(--mu);font-size:11.5px;margin-bottom:8px}.op .a{display:flex;gap:5px;flex-wrap:wrap}.op .a .s{padding:4px 8px;font-size:11px}.tw{overflow-x:auto;border-radius:var(--r2)}.tw table{width:100%;border-collapse:collapse;font-size:13px}.tw thead th{text-align:left;padding:11px 14px;font-size:11px;font-weight:600;color:var(--mu);text-transform:uppercase;letter-spacing:.05em;border-bottom:1px solid var(--line);background:var(--sf2);white-space:nowrap}.tw tbody td{padding:11px 14px;border-bottom:1px solid var(--line);color:var(--tx);vertical-align:middle}.tw tbody tr:last-child td{border-bottom:0}.tw tbody tr.cl{cursor:pointer;transition:background .12s}.tw tbody tr.cl:hover{background:var(--sf2)}.num{text-align:right;font-variant-numeric:tabular-nums}.wrap{max-width:280px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.flush .tw thead th:first-child{padding-left:18px}.flush .tw tbody td:first-child{padding-left:18px}.flush .tw thead th:last-child,.flush .tw tbody td:last-child{padding-right:18px}.srch{display:flex;align-items:center;gap:8px;background:var(--sf2);border:1px solid var(--line);border-radius:8px;padding:7px 11px;min-width:200px}.srch .ic{width:15px;height:15px;color:var(--mu)}.srch input{border:0;background:transparent;outline:none;font-family:inherit;font-size:13px;color:var(--tx);width:100%}.srch input::placeholder{color:var(--mu2)}.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-bottom:16px}.tabs a{padding:9px 14px;color:var(--mu);text-decoration:none;font-size:13px;font-weight:500;border-bottom:2px solid transparent;transition:all .15s}.tabs a:hover{color:var(--tx)}.tabs a.on{color:var(--ac);border-bottom-color:var(--ac)}.alert{display:flex;gap:12px;padding:14px 16px;border-radius:var(--r);background:var(--wab);border:1px solid var(--wab);color:var(--wa);font-size:13px}.alert .ic{width:18px;height:18px;flex-shrink:0;margin-top:1px}.alert.er{background:var(--erb);color:var(--er)}.alert.ok{background:var(--okb);color:var(--ok)}.alert b{display:block;margin-bottom:2px;font-weight:600}.alert code{background:rgba(0,0,0,.06);padding:1px 5px;border-radius:4px;font-size:11.5px}[data-theme=dark] .alert code{background:rgba(255,255,255,.08)}code{font-family:'JetBrains Mono',monospace;font-size:12px;background:var(--sf2);padding:2px 6px;border-radius:5px;border:1px solid var(--line)}p code{display:inline-block}.tl{padding:10px 0 10px 16px;border-left:2px solid var(--line);margin-left:6px;position:relative;font-size:13px}.tl::before{content:'';position:absolute;left:-5px;top:14px;width:8px;height:8px;border-radius:50%;background:var(--ac);border:2px solid var(--sf)}.tl b{font-size:12.5px}.tl small{color:var(--mu2);font-size:11px}dialog#d{border:0;border-radius:var(--r3);padding:0;background:transparent;max-width:560px;width:calc(100% - 32px);max-height:90vh;box-shadow:0 24px 60px rgba(15,23,42,.25)}dialog#d::backdrop{background:rgba(15,23,42,.5);backdrop-filter:blur(3px)}dialog#d.wide{max-width:980px}#dc{background:var(--sf);border-radius:var(--r3);border:1px solid var(--line);max-height:90vh;overflow-y:auto}#dc>.sk{margin:20px}#dc h3{padding:20px 22px 4px;font-size:16px;font-weight:600}#dc .sub{padding:0 22px 14px;color:var(--mu);font-size:12.5px}#dc .hd{padding:18px 22px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px}#dc .hd h3{padding:0;font-size:15px}#dc .hd .sub{padding:0;margin:0}#dc form{padding:22px;display:flex;flex-direction:column;gap:11px}#dc label{font-size:12px;font-weight:600;color:var(--tx);margin-bottom:-5px}#dc input,#dc select,#dc textarea{width:100%;padding:9px 12px;border:1px solid var(--line2);border-radius:8px;font-family:inherit;font-size:13px;background:var(--sf);color:var(--tx);transition:border .15s}#dc input:focus,#dc select:focus,#dc textarea:focus{outline:none;border-color:var(--ac);box-shadow:0 0 0 3px var(--ac2)}#dc textarea{resize:vertical;font-family:inherit}.fa{display:flex;justify-content:flex-end;gap:8px;padding:14px 22px;border-top:1px solid var(--line);margin-top:6px}.fh{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.fh label{flex:1;font-size:12px;font-weight:600}.fh input{flex:1;min-width:120px}.flds{display:flex;flex-direction:column;gap:6px;max-height:300px;overflow-y:auto;border:1px solid var(--line);border-radius:8px;padding:8px;background:var(--sf2)}.fr{display:flex;align-items:center;gap:10px;padding:6px 8px;border-radius:6px;background:var(--sf);font-size:12px}.fr .ck{flex-shrink:0;width:auto}.fr>div{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}.fr .lb{width:130px;flex-shrink:0;padding:5px 8px;font-size:12px}.fr .ag{width:120px;flex-shrink:0;padding:5px 8px;font-size:12px}.fr small{color:var(--mu2);font-size:10.5px;word-break:break-all}.chips{display:flex;gap:6px;flex-wrap:wrap}.chips button{padding:6px 11px;font-size:12px;background:var(--sf2);border:1px solid var(--line)}.chips button.on{background:var(--ac2);color:var(--ac);border-color:var(--ac)}.chat{display:flex;flex-direction:column;height:calc(100vh - 130px);min-height:480px;background:var(--sf);border:1px solid var(--line);border-radius:var(--r2);overflow:hidden}#msgs{flex:1;overflow-y:auto;padding:20px}.mc{display:flex;flex-direction:column;gap:14px;max-width:780px;margin:0 auto}.m{display:flex;gap:11px;max-width:80%;animation:fi .25s ease}@keyframes fi{from{opacity:0;transform:translateY(4px)}to{opacity:1}}.m.user{align-self:flex-end;flex-direction:row-reverse}.m .av{width:30px;height:30px;border-radius:8px;display:grid;place-items:center;flex-shrink:0;background:var(--ac2);color:var(--ac)}.m.user .av{display:none}.m .tx,.m.user>div:last-child{background:var(--sf2);border:1px solid var(--line);padding:10px 14px;border-radius:12px 12px 12px 2px;font-size:13.5px;line-height:1.55}.m.user>div:last-child{background:var(--ac);color:#fff;border:0;border-radius:12px 12px 2px 12px}.m.assistant .av{background:linear-gradient(135deg,var(--ac),var(--ac3));color:#fff}.m.err{align-self:flex-start;background:var(--erb);color:var(--er);padding:8px 12px;border-radius:8px;font-size:12px}.m .tx pre{background:var(--sf);border:1px solid var(--line);padding:10px;border-radius:8px;overflow-x:auto;font-size:12px;margin:6px 0;font-family:'JetBrains Mono',monospace}.dots{display:flex;gap:4px;padding:14px}.dots b{width:7px;height:7px;border-radius:50%;background:var(--mu2);animation:bounce 1.2s infinite}.dots b:nth-child(2){animation-delay:.15s}.dots b:nth-child(3){animation-delay:.3s}@keyframes bounce{0%,60%,100%{transform:translateY(0);opacity:.5}30%{transform:translateY(-5px);opacity:1}}.cmp{border-top:1px solid var(--line);padding:14px;background:var(--sf)}.box{display:flex;gap:10px;align-items:flex-end;max-width:780px;margin:0 auto}.box textarea{flex:1;resize:none;border:1px solid var(--line2);border-radius:12px;padding:10px 14px;font-family:inherit;font-size:13.5px;background:var(--sf2);color:var(--tx);max-height:160px}.box textarea:focus{outline:none;border-color:var(--ac);box-shadow:0 0 0 3px var(--ac2)}.snd{width:38px;height:38px;border-radius:10px;background:var(--ac);border:0;color:#fff;cursor:pointer;display:grid;place-items:center;flex-shrink:0}.snd:disabled{background:var(--line2);cursor:not-allowed}.snd .ic{width:18px;height:18px}@media (max-width:980px){body{grid-template-columns:1fr}aside{position:fixed;left:0;top:0;z-index:20;transform:translateX(-100%);transition:transform .25s;width:var(--sb);box-shadow:var(--sh2)}aside.open{transform:translateX(0)}.pg{padding:0 16px 32px}.top{padding:16px}.kpis{grid-template-columns:repeat(2,1fr)}.g2,.grid{grid-template-columns:1fr}.kb{grid-template-columns:1fr}.col{min-height:auto}}@media (max-width:560px){.kpis{grid-template-columns:1fr}.top{flex-direction:column;align-items:stretch}.act{justify-content:flex-end}}.menu-btn{display:none}@media (max-width:980px){.menu-btn{display:grid;place-items:center;position:fixed;top:14px;right:14px;z-index:25;width:40px;height:40px;border-radius:10px;background:var(--sf);border:1px solid var(--line);box-shadow:var(--sh);cursor:pointer}.menu-btn .ic{width:20px;height:20px}}</style><script>
+document.documentElement.dataset.theme=localStorage.t||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light')</script></head><body><button class="menu-btn" onclick="document.querySelector('aside').classList.toggle('open')"><svg class="ic" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button><aside><div class="brand"><i id="lg">C</i><span id="co">CRM</span></div><nav id="nav"></nav><div class="side-b"><a href="#set" data-h="set" id="setl"></a><button class="tg" onclick="tt()"><span id="tgi"></span><span><em id="tgt">Mode sombre</em></span></button></div></aside><main id="m"></main><dialog id="d"><div id="dc"></div></dialog><script>
+const $=s=>document.querySelector(s);
+const IC={
+dash:'<rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/>',
+opp:'<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 7v7M12 7v4M16 7v9"/>',
+users:'<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>',
+check:'<circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/>',
+mega:'<path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/>',
+chart:'<path d="M3 3v18h18"/><path d="M18 17V9M13 17V5M8 17v-3"/>',
+cart:'<circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2 2h2l2.7 12.4a2 2 0 0 0 2 1.6h9.8a2 2 0 0 0 2-1.6L22 7H5"/>',
+bolt:'<path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/>',
+spark:'<path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3L12 3z"/>',
+globe:'<circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 4 10 15 15 0 0 1-4 10 15 15 0 0 1-4-10 15 15 0 0 1 4-10z"/>',
+set:'<path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/>',
+db:'<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/>',
+plus:'<path d="M12 5v14M5 12h14"/>',
+refresh:'<path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/>',
+trash:'<path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/>',
+edit:'<path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4 12.5-12.5z"/>',
+dl:'<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>',
+search:'<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>',
+sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
+moon:'<path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/>',
+up:'<path d="M12 19V5M5 12l7-7 7 7"/>',
+back:'<path d="m15 18-6-6 6-6"/>',
+mail:'<rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/>',
+list:'<path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/>',
+play:'<circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4V8z"/>',
+alert:'<path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0zM12 9v4M12 17h.01"/>',
+clock:'<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>',
+tgt:'<circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/>'
+};
+const ic=(n,c='')=>`<svg class="ic ${c}" viewBox="0 0 24 24">${IC[n]||''}</svg>`;
+const ST=['Nouveau','Contacté','Qualifié','Proposition','Gagné'],TY=['Note','Appel','WhatsApp','Email','RDV'];
+let CUR='',BUSY=0,CFG={},TRK=[];const CH={};
+let KEY=localStorage.k||prompt('Clé API du CRM')||'';localStorage.k=KEY;
+const api=async(p,m='GET',b)=>{const r=await fetch('/api/'+p,{method:m,headers:{authorization:'Bearer '+KEY,'content-type':'application/json'},body:b?JSON.stringify(b):undefined});if(r.status==401){localStorage.removeItem('k');location.reload();return new Promise(()=>{})}const j=await r.json().catch(()=>({error:'Réponse invalide'}));if(!r.ok&&!j.error)j.error='Erreur '+r.status;return j};
+const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=v=>new Intl.NumberFormat('fr-DZ').format(Math.round(v||0))+' DA';
+const nb=v=>new Intl.NumberFormat('fr-FR').format(Math.round((+v||0)*100)/100);
+const today=()=>new Date().toLocaleDateString('sv');
+const fd=d=>d?new Date(d).toLocaleString('fr-FR',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'}):'—';
+const ago=d=>{if(!d)return '—';const s=(Date.now()-new Date(d))/1e3;if(s<60)return "à l'instant";if(s<3600)return 'il y a '+Math.floor(s/60)+' min';if(s<86400)return 'il y a '+Math.floor(s/3600)+' h';return 'il y a '+Math.floor(s/86400)+' j'};
+const dur=ms=>ms==null?'—':ms<1000?ms+' ms':ms<60000?(ms/1000).toFixed(1)+' s':Math.round(ms/60000)+' min';
+const sbd=s=>{const m={success:['ok','Succès'],error:['er','Erreur'],crashed:['er','Crash'],failed:['er','Échec'],running:['in','En cours'],waiting:['wa','En attente'],new:['in','Nouveau'],canceled:['','Annulé']}[s]||['',s||'—'];return `<span class="bd ${m[0]}">${e(m[1])}</span>`};
+const M=(t,act,body,sub)=>{$('#m').innerHTML=`<header class="top"><div><h2>${t}</h2>${sub?`<p>${sub}</p>`:''}</div><div class="act">${act||''}</div></header><div class="pg">${body}</div>`};
+const SK='<div class="kpis"><div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div></div><div class="sk" style="height:220px"></div>';
+const kpi=(i,v,l,c='')=>`<div class="kpi"><div class="ico ${c}">${ic(i)}</div><div><b>${v}</b><small>${l}</small></div></div>`;
+const alertBox=(t,m,c='')=>`<div class="alert ${c}">${ic('alert')}<div><b>${t}</b>${m}</div></div>`;
+const cn=(id,n)=>id?`<a href="#contact/${id}" style="color:var(--ac);text-decoration:none">${e(n)}</a>`:'—';
+const dlg=(h,w)=>{$('#dc').innerHTML=h;const d=$('#d');d.classList.toggle('wide',!!w);if(!d.open)d.showModal()};
+const cl=()=>$('#d').close();$('#d').addEventListener('click',ev=>{if(ev.target.id=='d')cl()});
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n);
+
+// ---- formulaire générique ----
+function form(title,fields,cb,v={}){
+  dlg(`<form id="f"><h3>${title}</h3>`+fields.map(([n,l,t,o])=>{const x=v[n]??'';return `<label>${l}</label>`+(t=='select'?`<select name="${n}">${o.map(y=>`<option value="${e(y[0])}"${y[0]==x?' selected':''}>${e(y[1])}</option>`).join('')}</select>`:t=='area'?`<textarea name="${n}" rows="4">${e(x)}</textarea>`:`<input name="${n}" type="${t||'text'}" value="${e(x)}">`)}).join('')+`<div class="fa"><button type="button" onclick="cl()">Annuler</button><button class="p">Enregistrer</button></div></form>`);
+  $('#f').onsubmit=async ev=>{ev.preventDefault();await cb(Object.fromEntries(new FormData(ev.target)));cl();route();loadTabs()};
+}
+const del=async(t,i)=>{if(confirm('Supprimer cet élément ?')){await api(t+'/'+i,'DELETE');route();if(t=='trackers'){location.hash='#n8n';}loadTabs()}};
+const cl_=c=>[['','—'],...c.map(x=>[x.id,x.name])];
+const CF=[['name','Nom'],['email','Email','email'],['phone','Téléphone'],['company','Société'],['source','Source / campagne'],['tags','Tags'],['notes','Notes','area']];
+
+// ---- graphiques ----
+function bars(days){
+  const w=640,h=170,mx=Math.max(1,...days.map(d=>d.ok+d.err)),bw=w/days.length;
+  return `<svg viewBox="0 0 ${w} ${h+26}" style="width:100%;height:auto" role="img" aria-label="Exécutions par jour">`+[0,.5,1].map(f=>`<line x1="0" x2="${w}" y1="${h-f*h}" y2="${h-f*h}" stroke="${css('--line')}" stroke-dasharray="3 4"/>`).join('')+days.map((d,i)=>{const ho=d.ok/mx*h,he=d.err/mx*h,x=i*bw+bw*.18,ww=bw*.64;return `<g><title>${d.d} · ${d.ok} succès · ${d.err} erreurs</title><rect x="${x}" y="${h-ho-he}" width="${ww}" height="${he}" rx="3" fill="${css('--er')}"/><rect x="${x}" y="${h-ho}" width="${ww}" height="${ho}" rx="3" fill="${css('--ok')}"/><text x="${x+ww/2}" y="${h+16}" font-size="10" text-anchor="middle" fill="${css('--mu')}">${d.d.slice(8)}/${d.d.slice(5,7)}</text></g>`}).join('')+`</svg><div class="chips" style="margin-top:8px"><span class="mut"><i style="display:inline-block;width:9px;height:9px;border-radius:3px;background:var(--ok);margin-right:5px;vertical-align:middle"></i>Succès</span><span class="mut"><i style="display:inline-block;width:9px;height:9px;border-radius:3px;background:var(--er);margin-right:5px;vertical-align:middle"></i>Erreurs</span></div>`;
+}
+const pct=(a,b)=>b?Math.round(a/b*100):0;
+const rate=(a,b)=>b?`<span class="pb ${pct(a,b)<80?'bad':''}"><b><u style="width:${pct(a,b)}%"></u></b></span>${pct(a,b)} %`:'<span class="mut">—</span>';
+const csv=(name,head,rows)=>{const q=v=>'"'+String(v??'').replace(/"/g,'""')+'"';const b=new Blob(['\ufeff'+[head,...rows].map(r=>r.map(q).join(';')).join('\n')],{type:'text/csv'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name+'.csv';a.click()};
+
+// ---- onglets dynamiques ----
+const NAV=[['Principal',[['dash','dash','Tableau de bord'],['opps','opp','Opportunités'],['contacts','users','Contacts'],['tasks','check','Tâches']]],['Croissance',[['marketing','mega','Marketing'],['reporting','chart','Reporting'],['commerce','cart','Commerce']]],['Automatisation',[['n8n','bolt','Dashboard n8n'],['hooks','play','Webhooks sortants']]]];
+async function loadTabs(){
+  const t=await api('trackers');TRK=Array.isArray(t)?t.slice().reverse():[];
+  const L=NAV.map(([s,a])=>`<p class="sec">${s}</p>`+a.map(([h,i,l])=>`<a href="#${h}" data-h="${h}" title="${l}">${ic(i)}<span>${l}</span></a>`).join('')).join('')
+   +`<p class="sec">Suivis n8n<button title="Nouveau suivi" onclick="trackerWizard()">${ic('plus')}</button></p>`
+   +(TRK.map(x=>`<a href="#suivi/${x.id}" data-h="suivi/${x.id}" title="${e(x.name)}">${ic('list')}<span>${e(x.name)}</span></a>`).join('')||`<a onclick="trackerWizard()" style="font-size:12px">${ic('plus')}<span>Créer un suivi</span></a>`)
+   +`<p class="sec">Outils</p>`+[['ai','spark','Assistant IA'],['memoire','db','Mémoire IA'],['sites','globe','Sites et apps']].map(([h,i,l])=>`<a href="#${h}" data-h="${h}" title="${l}">${ic(i)}<span>${l}</span></a>`).join('');
+  $('#nav').innerHTML=L;mark();
+}
+const mark=()=>{const h=(location.hash||'#dash').slice(1);document.querySelectorAll('nav a[data-h],#setl').forEach(x=>{const k=x.dataset.h,on=k==h||(k=='contacts'&&h.startsWith('contact/'))||(k=='n8n'&&h.startsWith('wf/'));x.classList.toggle('on',on)})};
+
+// ---- vues ----
+</script><script>
+const V={
+async dash(){
+  M('Tableau de bord','<button class="p" onclick="V.newOpp()">'+ic('plus')+' Nouvelle opportunité</button>',SK);
+  const [o,t]=await Promise.all([api('opportunities'),api('tasks')]);
+  const n=s=>o.filter(x=>x.status==s).length,T=o.length||1,R=70,C=2*Math.PI*R;let off=0;
+  const d=[['Ouvert',n('open'),'#4f8ef7'],['Gagné',n('won'),'#22c55e'],['Perdu',n('lost'),'#8b93f0'],['Abandonné',n('abandoned'),'#22d3ee']];
+  const arcs=d.map(([l,v,c])=>{const L=v/T*C,a=`<circle r="${R}" cx="90" cy="90" fill="none" stroke="${c}" stroke-width="14" stroke-dasharray="${L} ${C-L}" stroke-dashoffset="${-off}" transform="rotate(-90 90 90)"/>`;off+=L;return a}).join('');
+  const cnt=ST.map(s=>[s,o.filter(x=>x.stage==s&&x.status=='open').length]),mx=Math.max(1,...cnt.map(x=>x[1])),val=o.filter(x=>x.status=='open').reduce((a,x)=>a+(+x.value||0),0),td=t.filter(x=>!x.done&&x.due&&x.due<=today());
+  const won=o.filter(x=>x.status=='won').reduce((a,x)=>a+(+x.value||0),0);
+  M('Tableau de bord','<button class="p" onclick="V.newOpp()">'+ic('plus')+' Nouvelle opportunité</button>',
+  `<div class="kpis">${kpi('opp',o.length,'Opportunités')}${kpi('tgt',money(val),'Valeur du pipeline ouvert','in')}${kpi('check',money(won),'Chiffre gagné','ok')}${kpi('clock',td.length,'Tâches à traiter','wa')}</div>
+  <div class="g2"><div class="card"><h3>Entonnoir de vente</h3><div class="sub">Opportunités ouvertes par étape</div>${cnt.map(([s,v])=>`<div class="bar"><span>${s}</span><div><b style="width:${v/mx*100}%"></b></div><span style="width:30px;text-align:right">${v}</span></div>`).join('')}</div>
+  <div class="card"><h3>Statut des opportunités</h3><div class="sub">Tous pipelines</div><div class="donut"><svg width="180" height="180"><circle r="${R}" cx="90" cy="90" fill="none" stroke="${css('--line')}" stroke-width="14"/>${arcs}<text x="90" y="98" text-anchor="middle" font-size="26" font-weight="600" fill="${css('--tx')}">${o.length}</text></svg><div class="lg">${d.map(([l,v,c])=>`<div><i style="background:${c}"></i>${l} <b>${v}</b></div>`).join('')}</div></div></div></div>
+  <div class="card"><h3>À faire aujourd'hui</h3><div class="sub">${td.length} tâche(s) à traiter ou en retard</div>${td.slice(0,6).map(x=>`<div class="row"><span>${e(x.title)}</span>${cn(x.contact_id,x.contact_name)}<small class="late">${e(x.due)}</small></div>`).join('')||'<div class="mut">Rien de prévu.</div>'}</div>`);
+},
+async opps(){
+  const o=(await api('opportunities')).filter(x=>x.status=='open');
+  M('Opportunités','<button class="p" onclick="V.newOpp()">'+ic('plus')+' Nouvelle</button>',`<div class="kb">${ST.map(s=>`<div class="col" ondragover="event.preventDefault()" ondrop="V.drop(event,'${s}')"><h4>${s}<span>${o.filter(x=>x.stage==s).length}</span></h4>${o.filter(x=>x.stage==s).map(x=>`<div class="op" draggable="true" ondragstart="event.dataTransfer.setData('i',${x.id})"><b>${e(x.title)}</b><small>${cn(x.contact_id,x.contact_name)} · ${money(x.value)}</small><div class="a"><button class="s" onclick="V.st(${x.id},'won')">Gagné</button><button class="s" onclick="V.st(${x.id},'lost')">Perdu</button><button class="s g d" onclick="del('opportunities',${x.id})">${ic('trash')}</button></div></div>`).join('')}</div>`).join('')}</div>`);
+},
+async drop(ev,s){await api('opportunities/'+ev.dataTransfer.getData('i'),'PUT',{stage:s,status:s=='Gagné'?'won':'open'});route()},
+async st(i,s){await api('opportunities/'+i,'PUT',{status:s});route()},
+async newOpp(cid){const c=await api('contacts');form('Nouvelle opportunité',[['title','Titre'],['contact_id','Contact','select',cl_(c)],['value','Valeur (DA)','number'],['stage','Étape','select',ST.map(s=>[s,s])]],b=>api('opportunities','POST',{...b,contact_id:b.contact_id||null,value:+b.value||0}),{contact_id:cid})},
+async contacts(q=''){
+  const c=await api('contacts?q='+encodeURIComponent(q));
+  M('Contacts',`<div class="srch">${ic('search')}<input placeholder="Rechercher…" value="${e(q)}" onchange="V.contacts(this.value)"></div><button class="p" onclick="V.newC()">${ic('plus')} Nouveau</button>`,`<div class="card flush"><div class="tw"><table><thead><tr><th>Nom</th><th>Email</th><th>Téléphone</th><th>Société</th><th>Source</th><th></th></tr></thead><tbody>${c.map(x=>`<tr><td><b>${cn(x.id,x.name)}</b></td><td>${e(x.email)}</td><td>${e(x.phone)}</td><td>${e(x.company)}</td><td>${x.source?`<span class="tag">${e(x.source)}</span>`:''}</td><td class="num"><button class="g d s" onclick="del('contacts',${x.id})">${ic('trash')}</button></td></tr>`).join('')||'<tr><td colspan=6 class="empty">Aucun contact. Ajoutes-en un ou envoie un lead depuis n8n.</td></tr>'}</tbody></table></div></div>`);
+},
+newC(){form('Nouveau contact',CF,b=>api('contacts','POST',b))},
+async contact(id){
+  const [c,ac,tk,op,iv,ses]=await Promise.all([api('contacts/'+id),api('activities?contact_id='+id),api('tasks?contact_id='+id),api('opportunities?contact_id='+id),api('invoices?contact_id='+id),api('chat/sessions')]);
+  const dg=x=>String(x||'').replace(/\D/g,''),t9=x=>dg(x).slice(-9),em=String(c.email||'').toLowerCase();
+  const m=(Array.isArray(ses)?ses:[]).filter(x=>{const k=String(x.session).toLowerCase();return k=='contact-'+id||(em&&k==em)||(t9(c.phone).length>=9&&t9(k)==t9(c.phone))});
+  M(e(c.name),`<a href="#contacts"><button>${ic('back')} Contacts</button></a><button onclick="V.editC(${id})">${ic('edit')} Modifier</button><button class="p" onclick="V.newTask(${id})">${ic('plus')} Tâche</button><button class="p" onclick="V.newAct(${id})">${ic('plus')} Note</button><button class="p" onclick="V.newOpp(${id})">${ic('plus')} Opportunité</button>`,
+  `<div class="grid"><div><div class="card"><h3>Informations</h3><div class="sub">${e(c.notes)}</div><p>${['email','phone','company','source','tags'].map(k=>c[k]?`<span class="mut">${k}</span> &nbsp;${e(c[k])}<br>`:'').join('')}</p></div>
+  <div class="card"><h3>Opportunités</h3>${op.map(x=>`<div class="row"><span>${e(x.title)}</span><span class="bd">${e(x.status=='open'?x.stage:x.status)}</span>${money(x.value)}</div>`).join('')||'<div class="mut">Aucune.</div>'}</div>
+  <div class="card"><h3>Documents</h3>${iv.map(x=>`<div class="row"><span>${e(x.number)}</span><span class="bd">${e(x.status)}</span>${money(x.total)}</div>`).join('')||'<div class="mut">Aucun.</div>'}</div></div>
+  <div><div class="card"><h3>Tâches</h3>${tk.map(V.taskRow).join('')||'<div class="mut">Aucune.</div>'}</div>
+  <div class="card"><h3>Conversations IA</h3>${m.map(x=>`<div class="row"><span>${e(x.agent)} · ${x.n} msg</span><small class="mut">${fd(x.last)}</small></div>`).join('')||'<div class="mut">Aucune.</div>'}</div>
+  <div class="card"><h3>Historique</h3>${ac.map(x=>`<div class="tl"><b>${e(x.type||'Note')}</b> <small>${fd(x.created)}</small><br>${e(x.text)}</div>`).join('')||'<div class="mut">Aucune activité.</div>'}</div></div></div>`);
+},
+async editC(id){form('Modifier le contact',CF,b=>api('contacts/'+id,'PUT',b),await api('contacts/'+id))},
+newAct(id){form('Nouvelle note',[['type','Type','select',TY.map(x=>[x,x])],['text','Détail','area']],b=>api('activities','POST',{...b,contact_id:id}))},
+taskRow:t=>`<div class="row"><input type="checkbox" ${t.done?'checked':''} onchange="V.tog(${t.id},this.checked)"><span class="${t.done?'done':''}">${e(t.title)}</span>${cn(t.contact_id,t.contact_name)}<small class="${!t.done&&t.due&&t.due<today()?'late':'mut'}">${e(t.due)}</small><button class="g d s" onclick="del('tasks',${t.id})">${ic('trash')}</button></div>`,
+async tog(i,d){await api('tasks/'+i,'PUT',{done:d?1:0});route()},
+async newTask(cid){const c=await api('contacts');form('Nouvelle tâche',[['title','Tâche'],['contact_id','Contact','select',cl_(c)],['due','Échéance','date']],b=>api('tasks','POST',{...b,contact_id:b.contact_id||null,done:0}),{contact_id:cid,due:today()})},
+async tasks(f='today'){
+  const t=await api('tasks'),T=today(),F={today:x=>!x.done&&(!x.due||x.due<=T),soon:x=>!x.done&&x.due>T,done:x=>x.done};
+  M('Tâches','<button class="p" onclick="V.newTask()">'+ic('plus')+' Nouvelle</button>',`<div class="tabs">${[['today',"Aujourd'hui"],['soon','À venir'],['done','Terminées']].map(([k,l])=>`<a href="#tasks/${k}" class="${k==f?'on':''}">${l}</a>`).join('')}</div><div class="card">${t.filter(F[f]).map(V.taskRow).join('')||'<div class="empty">Aucune tâche ici.</div>'}</div>`);
+},
+async marketing(){
+  const [r,c]=await Promise.all([api('reports'),api('campaigns')]),S=Object.fromEntries(r.by_source.map(x=>[x.source,x])),mx=Math.max(1,...r.by_source.map(x=>x.leads));
+  M('Marketing','<button class="p" onclick="V.newCamp()">'+ic('plus')+' Campagne</button>',`<div class="card flush"><div class="hd" style="padding:16px 20px"><div><h3>Campagnes</h3><div class="sub" style="margin:0">Le champ « Source » d'un lead doit porter le même nom que la campagne.</div></div></div><div class="tw"><table><thead><tr><th>Campagne</th><th>Canal</th><th class="num">Budget</th><th class="num">Leads</th><th class="num">Gagnés</th><th class="num">Coût / lead</th><th></th></tr></thead><tbody>${c.map(x=>{const s=S[x.name]||{leads:0,won:0};return `<tr><td><b>${e(x.name)}</b></td><td>${e(x.channel)}</td><td class="num">${money(x.budget)}</td><td class="num">${s.leads}</td><td class="num">${s.won}</td><td class="num">${s.leads?money(x.budget/s.leads):'—'}</td><td class="num"><button class="g d s" onclick="del('campaigns',${x.id})">${ic('trash')}</button></td></tr>`}).join('')||'<tr><td colspan=7 class="empty">Aucune campagne.</td></tr>'}</tbody></table></div></div>
+  <div class="card"><h3>Toutes les sources</h3><div class="sub">Nombre de leads</div>${r.by_source.map(x=>`<div class="bar"><span>${e(x.source)}</span><div><b style="width:${x.leads/mx*100}%"></b></div><span style="width:60px;text-align:right">${x.leads} leads</span></div>`).join('')||'<div class="mut">Aucun lead.</div>'}</div>`);
+},
+newCamp(){form('Nouvelle campagne',[['name',"Nom (= source des leads)"],['channel','Canal (Meta Ads, WhatsApp…)'],['budget','Budget (DA)','number']],b=>api('campaigns','POST',{...b,budget:+b.budget||0}))},
+async reporting(){
+  const r=await api('reports'),t=r.totals,mx=Math.max(1,...r.won_by_month.map(x=>x.value)),ms=Math.max(1,...r.by_source.map(x=>x.leads));
+  M('Reporting','',`<div class="kpis">${kpi('users',t.contacts,'Contacts')}${kpi('opp',t.opps,'Opportunités','in')}${kpi('tgt',t.opps?Math.round(t.won/t.opps*100)+' %':'—','Taux de conversion','wa')}${kpi('check',money(t.won_value),'Chiffre gagné','ok')}</div>
+  <div class="grid"><div class="card"><h3>Leads par source</h3><div class="sub">Leads · gagnés</div>${r.by_source.map(x=>`<div class="bar"><span>${e(x.source)}</span><div><b style="width:${x.leads/ms*100}%"></b></div><span style="width:70px;text-align:right">${x.leads} · ${x.won}</span></div>`).join('')||'<div class="mut">Aucune donnée.</div>'}</div>
+  <div class="card"><h3>Gagné par mois</h3><div class="sub">Valeur des opportunités gagnées</div>${r.won_by_month.map(x=>`<div class="bar"><span>${e(x.m)}</span><div><b style="width:${x.value/mx*100}%"></b></div><span style="width:110px;text-align:right">${money(x.value)}</span></div>`).join('')||'<div class="mut">Aucune vente gagnée.</div>'}</div></div>`);
+},
+async commerce(){
+  const i=await api('invoices');
+  M('Commerce','<button class="p" onclick="V.newInv()">'+ic('plus')+' Devis / Facture</button>',`<div class="card flush"><div class="tw"><table><thead><tr><th>N°</th><th>Client</th><th class="num">Total TTC</th><th>Statut</th><th></th></tr></thead><tbody>${i.map(x=>`<tr><td><b>${e(x.number)}</b></td><td>${cn(x.contact_id,x.contact_name)}</td><td class="num">${money(x.total)}</td><td><select onchange="api('invoices/${x.id}','PUT',{status:this.value})">${['brouillon','envoyé','payé','annulé'].map(s=>`<option${s==x.status?' selected':''}>${s}</option>`).join('')}</select></td><td class="num"><button class="s" onclick="V.print(${x.id})">${ic('dl')} Imprimer</button> <button class="g d s" onclick="del('invoices',${x.id})">${ic('trash')}</button></td></tr>`).join('')||'<tr><td colspan=5 class="empty">Aucun document.</td></tr>'}</tbody></table></div></div>`);
+},
+lines:s=>(s||'').split('\n').filter(x=>x.trim()).map(x=>{const a=x.split('|').map(y=>y.trim());return [a[0],+a[1]||1,+a[2]||0]}),
+async newInv(){const c=await api('contacts');form('Nouveau document',[['type','Type','select',[['devis','Devis'],['facture','Facture']]],['contact_id','Client','select',cl_(c)],['items','Lignes (désignation | qté | prix unitaire)','area'],['tva','TVA (%)','number']],b=>{const ht=V.lines(b.items).reduce((a,l)=>a+l[1]*l[2],0),tva=b.tva===''?19:+b.tva;return api('invoices','POST',{...b,contact_id:b.contact_id||null,tva,total:Math.round(ht*(1+tva/100))})},{tva:19,items:'Prestation | 1 | 10000'})},
+async print(i){const v=(await api('invoices')).find(x=>x.id==i),L=V.lines(v.items),ht=v.total/(1+v.tva/100),w=open('','_blank');w.document.write(`<title>${e(v.number)}</title><body style="font:14px sans-serif;max-width:720px;margin:40px auto"><h1>${e(CFG.company)}</h1><h2>${v.type=='facture'?'Facture':'Devis'} ${e(v.number)}</h2><p>Date : ${e(v.created.slice(0,10))}<br>Client : ${e(v.contact_name||'')}</p><table style="width:100%;border-collapse:collapse" border=1 cellpadding=6><tr><th align=left>Désignation</th><th>Qté</th><th>Prix unitaire</th><th>Total</th></tr>${L.map(l=>`<tr><td>${e(l[0])}</td><td align=center>${l[1]}</td><td align=right>${money(l[2])}</td><td align=right>${money(l[1]*l[2])}</td></tr>`).join('')}</table><p align=right>Total HT : ${money(ht)}<br>TVA ${v.tva} % : ${money(v.total-ht)}<br><b>Total TTC : ${money(v.total)}</b></p>`);w.document.close();w.print()},
+
+// ===== Dashboard n8n =====
+async n8n(){
+  const refresh=`<button onclick="route()">${ic('refresh')} Actualiser</button><button class="p" onclick="trackerWizard()">${ic('plus')} Nouveau suivi</button>`;
+  M('Automatisations n8n',refresh,SK,'Vue d’ensemble de tous vos workflows');
+  const [s,o]=await Promise.all([api('n8n/status'),api('n8n/overview')]);
+  if(o.error||s.configured===false){return M('Automatisations n8n',refresh,alertBox('Connexion n8n impossible',e(o.error||s.error||'Variables manquantes')+'<br><br>Vérifie dans Coolify : <code>N8N_URL</code> (ex. https://n8n.mondomaine.com) et <code>N8N_API_KEY</code> (n8n → Paramètres → API n8n → Créer une clé). Après modification, redéploie.','er'))}
+  const W=o.workflows,tot=W.reduce((a,x)=>a+x.total,0),ok=W.reduce((a,x)=>a+x.success,0),er=W.reduce((a,x)=>a+x.error,0),act=W.filter(x=>x.active).length;
+  window.WF=W;
+  M('Automatisations n8n',refresh,`<div class="kpis">${kpi('bolt',act+' / '+W.length,'Workflows actifs')}${kpi('play',nb(tot),'Exécutions récentes','in')}${kpi('check',tot?pct(ok,tot)+' %':'—','Taux de succès','ok')}${kpi('alert',nb(er),'Exécutions en erreur',er?'er':'wa')}</div>
+  <div class="g2"><div class="card"><h3>Activité sur 14 jours</h3><div class="sub">Exécutions par jour, tous workflows</div>${bars(o.days)}</div>
+  <div class="card"><h3>Mes suivis</h3><div class="sub">Onglets personnalisés (emailing, leads…)</div>${TRK.map(x=>`<div class="row"><span>${ic('list')} <a href="#suivi/${x.id}" style="color:var(--ac);text-decoration:none">${e(x.name)}</a><br><small class="mut">${e(x.workflow_name)}</small></span></div>`).join('')||'<div class="mut" style="margin-bottom:12px">Aucun suivi pour le moment.</div>'}<button class="p" style="margin-top:12px" onclick="trackerWizard()">${ic('plus')} Créer un suivi</button></div></div>
+  <div class="card flush"><div class="hd"><div><h3>Workflows</h3><div class="sub" style="margin:0">${o.host} · ${o.executions} dernières exécutions analysées</div></div><div class="srch">${ic('search')}<input placeholder="Filtrer…" oninput="V.wfFilter(this.value)"></div></div><div class="tw"><table><thead><tr><th>Workflow</th><th>État</th><th class="num">Exéc.</th><th>Réussite</th><th class="num">Erreurs</th><th>Dernière exéc.</th><th class="num">Durée moy.</th><th></th></tr></thead><tbody id="wft"></tbody></table></div></div>`);
+  V.wfFilter('');
+},
+wfFilter(q){
+  q=q.toLowerCase();$('#wft').innerHTML=(window.WF||[]).filter(x=>(x.name+x.tags.join(' ')).toLowerCase().includes(q)).map(x=>`<tr class="cl" onclick="location.hash='#wf/${x.id}'"><td class="wrap"><b>${e(x.name)}</b>${x.tags.map(t=>`<span class="tag" style="margin-left:6px">${e(t)}</span>`).join('')}</td><td><span class="bd ${x.active?'ok':''}">${x.active?'Actif':'Inactif'}</span></td><td class="num">${x.total}</td><td>${rate(x.success,x.total)}</td><td class="num ${x.error?'late':''}">${x.error}</td><td>${x.last?sbd(x.lastStatus)+' <small class="mut">'+ago(x.last)+'</small>':'<span class="mut">—</span>'}</td><td class="num">${dur(x.avgMs)}</td><td class="num" onclick="event.stopPropagation()"><button class="s" onclick="trackerWizard({workflow_id:'${e(x.id)}'})">${ic('plus')} Suivi</button></td></tr>`).join('')||'<tr><td colspan=8 class="empty">Aucun workflow.</td></tr>';
+},
+async wf(id,f=''){
+  M('Workflow','<a href="#n8n"><button>'+ic('back')+' Retour</button></a>',SK);
+  const [w,ex]=await Promise.all([api('n8n/workflows'),api('n8n/executions?workflowId='+encodeURIComponent(id)+'&limit=100')]);
+  if(ex.error)return M('Workflow','<a href="#n8n"><button>'+ic('back')+' Retour</button></a>',alertBox('Erreur n8n',e(ex.error),'er'));
+  const wf=(Array.isArray(w)?w:[]).find(x=>x.id==id)||{name:'Workflow '+id},bad=s=>['error','crashed','failed'].includes(s),D={};
+  const days=[];for(let i=13;i>=0;i--){const d=new Date(Date.now()-i*864e5).toISOString().slice(0,10);D[d]={d,ok:0,err:0};days.push(D[d])}
+  ex.forEach(x=>{const d=D[(x.startedAt||'').slice(0,10)];if(d){x.status=='success'?d.ok++:bad(x.status)&&d.err++}});
+  const ok=ex.filter(x=>x.status=='success').length,er=ex.filter(x=>bad(x.status)).length,ms=ex.filter(x=>x.ms!=null),av=ms.length?ms.reduce((a,x)=>a+x.ms,0)/ms.length:null;
+  window.EX=ex;
+  M(e(wf.name),`<a href="#n8n"><button>${ic('back')} Retour</button></a><button onclick="route()">${ic('refresh')} Actualiser</button><button class="p" onclick="trackerWizard({workflow_id:'${e(id)}'})">${ic('plus')} Créer un suivi</button>`,
+  `<div class="kpis">${kpi('play',ex.length,'Exécutions analysées')}${kpi('check',ex.length?pct(ok,ex.length)+' %':'—','Taux de succès','ok')}${kpi('alert',er,'Erreurs',er?'er':'wa')}${kpi('clock',dur(av&&Math.round(av)),'Durée moyenne','in')}</div>
+  <div class="card"><h3>Exécutions par jour</h3><div class="sub">14 derniers jours</div>${bars(days)}</div>
+  <div class="card flush"><div class="hd"><div><h3>Dernières exécutions</h3><div class="sub" style="margin:0">Cliquez sur une ligne pour voir les données de chaque nœud</div></div><select onchange="V.exFilter('${e(id)}',this.value)"><option value="">Tous les statuts</option><option value="success">Succès</option><option value="error">Erreurs</option></select></div><div class="tw"><table><thead><tr><th>#</th><th>Statut</th><th>Démarrée</th><th>Mode</th><th class="num">Durée</th></tr></thead><tbody id="ext"></tbody></table></div></div>`,
+  e(id)?'ID '+e(id):'');
+  window.WFID=id;window.WFN=wf.name;V.exFilter(id,'');
+},
+exFilter(id,f){
+  $('#ext').innerHTML=(window.EX||[]).filter(x=>!f||(f=='error'?['error','crashed','failed'].includes(x.status):x.status==f)).map(x=>`<tr class="cl" onclick="V.exec('${e(x.id)}')"><td class="mono">${e(x.id)}</td><td>${sbd(x.status)}</td><td>${fd(x.startedAt)} <small class="mut">${ago(x.startedAt)}</small></td><td class="mut">${e(x.mode)}</td><td class="num">${dur(x.ms)}</td></tr>`).join('')||'<tr><td colspan=5 class="empty">Aucune exécution.</td></tr>';
+},
+async exec(id,node){
+  dlg('<div class="sk"></div><div class="sk"></div>',1);
+  const x=await api('n8n/executions/'+encodeURIComponent(id));
+  if(x.error)return dlg(alertBox('Erreur',e(x.error),'er')+'<div class="fa"><button onclick="cl()">Fermer</button></div>',1);
+  window.XD=x;const names=Object.keys(x.nodes);node=node&&x.nodes[node]?node:names[0];
+  V.execR(node);
+},
+execR(node){
+  const x=window.XD,names=Object.keys(x.nodes),n=x.nodes[node];
+  let body='<div class="empty">Aucune donnée enregistrée pour cette exécution (vérifie « Enregistrer les données d’exécution » dans les paramètres du workflow).</div>';
+  if(n){const keys=[...new Set(n.items.flatMap(it=>Object.keys(flat(it))))].slice(0,10);
+    body=n.error?alertBox('Erreur du nœud',e(n.error),'er'):'';
+    body+=n.items.length?`<div class="flds" style="max-height:340px"><table><thead><tr>${keys.map(k=>`<th>${e(k)}</th>`).join('')}</tr></thead><tbody>${n.items.slice(0,60).map(it=>{const f=flat(it);return `<tr>${keys.map(k=>`<td class="wrap" style="max-width:260px;overflow:hidden;text-overflow:ellipsis">${e(typeof f[k]=='object'?JSON.stringify(f[k]):f[k])}</td>`).join('')}</tr>`}).join('')}</tbody></table></div><div class="sub" style="margin-top:8px">${n.count} élément(s)${n.count>60?' · 60 affichés':''}</div>`:'<div class="mut">Ce nœud n’a produit aucun élément.</div>';}
+  dlg(`<div class="hd"><div><h3>Exécution ${e(x.id)} ${sbd(x.status)}</h3><div class="sub" style="margin:0">${fd(x.startedAt)} · ${dur(x.ms)}</div></div><button onclick="cl()">Fermer</button></div>${x.error?alertBox('Erreur d’exécution',e(x.error),'er'):''}<label style="padding:14px 22px 4px">Nœuds</label><div class="chips" style="padding:0 22px 14px">${names.map(k=>`<button class="${k==node?'on':''}" onclick="V.execR(this.dataset.n)" data-n="${e(k)}">${e(k)} <span class="mut">${x.nodes[k].count}</span></button>`).join('')}</div>${body}${node?`<div class="fa"><button class="p" onclick="trackerWizard({workflow_id:'${e(x.workflowId)}',node:window.XD.nodeSel||this.dataset.n},1)" data-n="${e(node)}">${ic('list')} Suivre ce nœud</button></div>`:''}`,1);
+},
+
+// ===== Onglet de suivi =====
+async suivi(id){
+  const t=await api('trackers/'+id);
+  if(!t.id)return M('Introuvable','','<div class="card empty">Ce suivi n’existe plus.</div>');
+  const A=`<button onclick="route()">${ic('refresh')} Actualiser</button><button onclick="V.editT(${t.id})">${ic('edit')} Configurer</button><button class="g d" onclick="del('trackers',${t.id})">${ic('trash')}</button>`;
+  M(e(t.name),A,SK,`${e(t.workflow_name||t.workflow_id)} · nœud « ${e(t.node)} » · ${t.mode=='items'?'une ligne par élément':'une ligne par exécution'}`);
+  const d=await api('trackers/'+id+'/data');
+  if(d.error)return M(e(t.name),A,alertBox('Impossible de charger les données',e(d.error),'er'));
+  const k=d.kpis,cols=d.cols;window.TD={t,d};
+  const ag=d.aggs.map((a,i)=>a&&a.type!='group'?kpi(a.type=='sum'?'chart':a.type=='avg'?'tgt':'list',nb(a.value),`${{sum:'Total',avg:'Moyenne',count:'Renseignés'}[a.type]} · ${e(cols[i].label||cols[i].path)}`,'in'):'').join('');
+  const gr=d.aggs.map((a,i)=>{if(!a||a.type!='group')return '';const mx=Math.max(1,...a.values.map(v=>v[1]));return `<div class="card"><h3>Répartition · ${e(cols[i].label||cols[i].path)}</h3><div class="sub">Valeurs les plus fréquentes</div>${a.values.map(v=>`<div class="bar"><span title="${e(v[0])}">${e(v[0])}</span><div><b style="width:${v[1]/mx*100}%"></b></div><span style="width:40px;text-align:right">${v[1]}</span></div>`).join('')||'<div class="mut">Aucune valeur.</div>'}</div>`}).join('');
+  M(e(t.name),A,`<div class="kpis">${kpi('play',k.execs,'Exécutions analysées')}${kpi('check',k.execs?pct(k.success,k.execs)+' %':'—','Taux de succès','ok')}${kpi('mail',nb(k.items),'Éléments traités','in')}${kpi('alert',k.error,'Exécutions en erreur',k.error?'er':'wa')}${ag}</div>
+  <div class="${gr?'g2':''}"><div class="card"><h3>Activité</h3><div class="sub">Exécutions par jour</div>${bars(d.days)}</div>${gr?`<div>${gr}</div>`:''}</div>
+  <div class="card flush"><div class="hd" style="padding:16px 20px;border-bottom:1px solid var(--line)"><div><h3>Données extraites</h3><div class="sub" style="margin:0">${d.total} ligne(s)${d.total>300?' · 300 affichées (export CSV complet)':''}</div></div><div class="srch">${ic('search')}<input placeholder="Filtrer…" oninput="V.tFilter(this.value)"></div><button onclick="V.tCsv()">${ic('dl')} CSV</button></div><div class="tw" style="max-height:520px"><table><thead><tr><th>Date</th><th>Statut</th>${t.mode=='runs'?'<th class="num">Éléments</th>':''}${cols.map(c=>`<th>${e(c.label||c.path)}</th>`).join('')}</tr></thead><tbody id="tb"></tbody></table></div></div>`,
+  `${e(t.workflow_name||t.workflow_id)} · n œud « ${e(t.node)} » · ${t.mode=='items'?'une ligne par élément':'une ligne par exécution'}`);
+  V.tFilter('');
+},
+tFilter(q){
+  q=q.toLowerCase();const {t,d}=window.TD,n=d.cols.length+(t.mode=='runs'?3:2);
+  const r=d.rows.filter(x=>!q||(x.v.join(' ')+x.st).toLowerCase().includes(q));
+  $('#tb').innerHTML=r.slice(0,300).map(x=>`<tr class="cl" onclick="V.exec('${e(x.id)}')"><td>${fd(x.at)}</td><td>${sbd(x.st)}</td>${t.mode=='runs'?`<td class="num">${x.n}</td>`:''}${x.v.map(v=>`<td class="wrap" style="max-width:300px">${e(v)}</td>`).join('')}</tr>`).join('')||`<tr><td colspan="${n}" class="empty">Aucune donnée. Vérifie que le nœud et les champs choisis existent dans les dernières exécutions.</td></tr>`;
+},
+tCsv(){const {t,d}=window.TD;csv(t.name,['Date','Statut',...(t.mode=='runs'?['Éléments']:[]),...d.cols.map(c=>c.label||c.path)],d.rows.map(x=>[x.at,x.st,...(t.mode=='runs'?[x.n]:[]),...x.v]))},
+async editT(id){const t=await api('trackers/'+id);trackerWizard({...t,cols:JSON.parse(t.cols||'[]')},0,id)},
+
+// ===== Webhooks sortants =====
+async hooks(){
+  const l=await api('webhook_log');
+  M('Webhooks sortants',`<button class="p" onclick="api('webhook_log/test','POST').then(route)">${ic('play')} Envoyer un test</button>`,`${CFG.hook?'':alertBox('N8N_WEBHOOK_URL non défini','Les événements du CRM (création de lead, changement d’étape…) sont journalisés mais pas envoyés.')}<div class="card flush"><div class="hd" style="padding:16px 20px"><div><h3>Événements envoyés à n8n</h3><div class="sub" style="margin:0">À chaque création, modification ou suppression. « Relancer » si n8n était hors ligne.</div></div></div><div class="tw"><table><thead><tr><th>Date</th><th>Événement</th><th>Statut</th><th></th></tr></thead><tbody>${l.map(x=>`<tr><td>${fd(x.created)}</td><td class="mono">${e(x.event)}</td><td>${sbd(x.status=='ok'?'success':x.status=='non configuré'?'waiting':'error')} <small class="mut">${e(x.status)}</small></td><td class="num"><button class="s" onclick="api('webhook_log/${x.id}/retry','POST').then(route)">Relancer</button></td></tr>`).join('')||'<tr><td colspan=4 class="empty">Aucun événement.</td></tr>'}</tbody></table></div></div>`);
+},
+
+// ===== IA =====
+sess:a=>localStorage['sess_'+a]||'main',
+async ai(){
+  const A=CFG.agents||[];
+  if(!CFG.chat||!A.length)return M('Assistant IA','',`<div class="card">Ajoute dans Coolify <code>CHAT_WEBHOOK_URL</code> (webhook n8n), ou bien <code>LIBRECHAT_URL</code>, <code>LIBRECHAT_API_KEY</code> et <code>AGENTS</code> (Nom=agent_id;Nom2=agent_id2), puis redéploie.</div>`);
+  if(!A.some(a=>a.id==CUR))CUR=A[0].id;const a=CUR;
+  if(!CH[a]){CH[a]=[];fetch('/api/chat/history?agent='+encodeURIComponent(a)+'&session='+encodeURIComponent(V.sess(a)),{headers:{authorization:'Bearer '+KEY}}).then(r=>r.json()).then(h=>{if(Array.isArray(h)&&h.length&&!CH[a].length){CH[a]=h.map(x=>({role:x.role,content:x.content}));if(CUR==a&&location.hash.startsWith('#ai'))V.ai()}}).catch(()=>{})}
+  const H=CH[a];
+  M('Assistant IA',`${A.length>1?`<select onchange="CUR=this.value;V.ai()">${A.map(x=>`<option value="${e(x.id)}"${x.id==a?' selected':''}>${e(x.name)}</option>`).join('')}</select>`:`<span class="bd nd">${e(A[0].name)}</span>`}<button onclick="CH['${e(a)}']=[];localStorage['sess_${e(a)}']='s'+Date.now();V.ai()">${ic('plus')} Nouvelle conversation</button>`,
+  `<div class="chat"><div id="msgs"><div class="mc">${H.length?H.map(V.bub).join(''):V.empty()}</div></div><div class="cmp"><form class="box" onsubmit="V.send(event)"><textarea id="q" rows="1" placeholder="Écris un message…" oninput="V.grow(this)" onkeydown="if(event.key=='Enter'&&!event.shiftKey){event.preventDefault();this.form.requestSubmit()}"></textarea><button class="snd" id="sb" disabled title="Envoyer">${ic('up')}</button></form></div></div>`);
+  const m=$('#msgs');m.scrollTop=m.scrollHeight;$('#q').focus();
+},
+grow(t){t.style.height='auto';t.style.height=Math.min(t.scrollHeight,160)+'px';$('#sb').disabled=!t.value.trim()},
+hint(b){const q=$('#q');q.value=b.textContent;V.grow(q);q.focus()},
+empty:()=>`<div style="margin:auto;text-align:center;padding:24px 0"><div class="av" style="width:48px;height:48px;margin:0 auto 14px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,var(--ac),var(--ac3));color:#fff">${ic('spark')}</div><h3 style="font-size:18px;font-weight:500;margin:0 0 18px">Comment puis-je vous aider ?</h3><div class="chips" style="justify-content:center">${['Rédige un message de relance WhatsApp','Prépare un plan de suivi pour mes leads','Résume les points clés de ma semaine'].map(t=>`<button onclick="V.hint(this)">${t}</button>`).join('')}</div></div>`,
+md:s=>e(s).replace(/```(?:\w+)?\n?([\s\S]*?)```/g,'<pre>$1</pre>').replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>'),
+bub:m=>m.role=='user'?`<div class="m user">${e(m.content)}</div>`:`<div class="m assistant"><i class="av">${ic('spark')}</i><div class="tx">${V.md(m.content)}</div></div>`,
+async send(ev){
+  ev.preventDefault();const t=$('#q').value.trim();if(!t||BUSY)return;BUSY=1;const a=CUR,h=CH[a]=CH[a]||[];h.push({role:'user',content:t});V.ai();
+  $('.mc').insertAdjacentHTML('beforeend',`<div class="m assistant"><i class="av">${ic('spark')}</i><div class="tx dots"><b></b><b></b><b></b></div></div>`);$('#msgs').scrollTop=$('#msgs').scrollHeight;
+  const r=await api('chat','POST',{agent:a,session:V.sess(a),messages:h});BUSY=0;
+  if(r.reply!==undefined&&!r.error)h.push({role:'assistant',content:r.reply||'(réponse vide)'});
+  if(location.hash.startsWith('#ai')&&CUR==a){V.ai();if(r.error)$('.mc').insertAdjacentHTML('beforeend',`<div class="m err">Erreur : ${e(r.error)}</div>`);$('#msgs').scrollTop=$('#msgs').scrollHeight}
+},
+nm:id=>((CFG.agents||[]).find(x=>x.id==id)||{}).name||id,
+async memoire(){
+  const s=await api('chat/sessions');
+  M('Mémoire IA',`<span class="bd nd">${s.length} conversation(s)</span>`,`<div class="card flush"><div class="tw"><table><thead><tr><th>Agent</th><th>Session</th><th class="num">Messages</th><th>Dernier</th><th>Aperçu</th><th></th></tr></thead><tbody>${(Array.isArray(s)?s:[]).map(x=>`<tr><td>${e(V.nm(x.agent))}</td><td class="mono">${e(x.session)}</td><td class="num">${x.n}</td><td>${fd(x.last)}</td><td class="wrap mut">${e(String(x.preview||'').slice(0,70))}</td><td class="num"><button class="s" data-a="${e(x.agent)}" data-s="${e(x.session)}" onclick="V.memV(this.dataset.a,this.dataset.s)">Voir</button> <button class="g d s" data-a="${e(x.agent)}" data-s="${e(x.session)}" onclick="V.memD(this.dataset.a,this.dataset.s)">${ic('trash')}</button></td></tr>`).join('')||'<tr><td colspan=6 class="empty">Aucune conversation.</td></tr>'}</tbody></table></div></div>`);
+},
+async memV(a,s){const h=await api('chat/history?agent='+encodeURIComponent(a)+'&session='+encodeURIComponent(s)+'&limit=500');dlg(`<div class="hd"><div><h3>${e(V.nm(a))} · ${e(s)}</h3></div><button onclick="cl()">Fermer</button></div>`+h.map(x=>`<div class="tl" style="white-space:pre-wrap"><b>${x.role=='user'?'Utilisateur':'Assistant'}</b> <small>${fd(x.created)}</small><br>${e(x.content)}</div>`).join(''),1)},
+async memD(a,s){if(confirm('Supprimer cette conversation ?')){await api('chat/history?agent='+encodeURIComponent(a)+'&session='+encodeURIComponent(s),'DELETE');route()}},
+
+async sites(){
+  const l=await api('links');
+  M('Sites et apps',`<button class="p" onclick="V.newLink()">${ic('plus')} Lien</button>`,`<div class="grid">${l.map(x=>`<div class="card"><h3><a href="${e(x.url)}" target="_blank" rel="noopener" style="color:var(--ac);text-decoration:none">${e(x.title)}</a></h3><div class="sub">${e(x.category)}</div><button class="s d" onclick="del('links',${x.id})">Retirer</button></div>`).join('')||'<div class="card">Ajoute tes sites, formulaires, n8n, Chatwoot, Odoo…</div>'}</div>`);
+},
+newLink(){form('Nouveau lien',[['title','Nom'],['url','Adresse (https://…)','url'],['category','Catégorie']],b=>api('links','POST',b))},
+async set(){
+  const [s]=await Promise.all([api('n8n/status')]),u=location.origin;
+  M('Paramètres','',`<div class="card"><h3>Connexion n8n (tableau de bord)</h3><div class="sub">Lecture des workflows et exécutions via l’API publique n8n</div><p>${s.configured?(s.ok?'<span class="bd ok">Connecté</span>':'<span class="bd er">Erreur</span>'):'<span class="bd wa">Non configuré</span>'} <code>${e(s.base||'N8N_URL manquant')}</code></p>${s.error?`<p class="late">${e(s.error)}</p>`:''}<p class="mut">Variables Coolify : <code>N8N_URL</code> · <code>N8N_API_KEY</code> (alias acceptés : N8N_API_URL, N8N_BASE_URL, N8N_HOST…)</p></div>
+  <div class="card"><h3>Créer un lead depuis n8n</h3><div class="sub">Nœud HTTP Request avec l’en-tête <code>Authorization: Bearer VOTRE_CLE</code></div><p><code>POST ${u}/api/leads</code></p><p><code>{"name":"…","phone":"…","email":"…","source":"Nom de campagne"}</code></p></div>
+  <div class="card"><h3>Connexion LibreChat</h3><div class="sub">Agents → Actions → importer le schéma, authentification Bearer</div><p><code>${u}/openapi.json</code></p></div>
+  <div class="card"><h3>Sauvegarde</h3><p><code>GET ${u}/api/export</code> (cron n8n vers Drive ou Sheets)</p></div>
+  <div class="card"><h3>Variables Coolify</h3><p><code>API_KEY</code> <code>N8N_URL</code> <code>N8N_API_KEY</code> <code>N8N_WEBHOOK_URL</code> <code>PUBLIC_URL</code> <code>CHAT_WEBHOOK_URL</code> <code>LIBRECHAT_URL</code> <code>LIBRECHAT_API_KEY</code> <code>AGENTS</code> <code>COMPANY</code> <code>MEMORY_LIMIT</code></p></div>`);
+}
+}
+</script><script>
+;
+
+// ===== Assistant de création / édition d'un suivi =====
+async function trackerWizard(pre={},fromExec,editId){
+  dlg('<div class="sk"></div><div class="sk"></div>',1);
+  const wfs=await api('n8n/workflows');
+  if(!Array.isArray(wfs)){return dlg(alertBox('n8n non disponible',e(wfs.error||''),'er')+'<div class="fa"><button onclick="cl()">Fermer</button></div>')}
+  const S={cols:{},schema:null};(pre.cols||[]).forEach(c=>S.cols[c.path]={label:c.label||'',agg:c.agg||'none'});
+  const wid=pre.workflow_id||wfs[0]?.id||'';
+  dlg(`<h3>${editId?'Configurer le suivi':'Nouveau suivi'}</h3><div class="sub">Choisissez un workflow, un nœud, puis les informations à extraire. Elles s’afficheront dans un onglet dédié.</div>
+  <form>
+  <label>Nom de l’onglet</label><input id="wn" placeholder="ex. Emailing — Newsletter" value="${e(pre.name||'')}">
+  <div class="two"><div><label>Workflow</label><select id="ww">${wfs.map(w=>`<option value="${e(w.id)}"${w.id==wid?' selected':''}>${e(w.name)}${w.active?'':' (inactif)'}</option>`).join('')}</select></div>
+  <div><label>Nœud à suivre</label><input id="wnode" list="nl" placeholder="Choisir ou saisir…" value="${e(pre.node||'')}"><datalist id="nl"></datalist></div></div>
+  <div class="two"><div><label>Une ligne par</label><select id="wmode"><option value="items"${pre.mode!='runs'?' selected':''}>élément (ex. chaque email envoyé)</option><option value="runs"${pre.mode=='runs'?' selected':''}>exécution</option></select></div>
+  <div><label>Exécutions analysées</label><select id="wlim">${[25,50,100].map(n=>`<option${(pre.lim||50)==n?' selected':''}>${n}</option>`).join('')}</select></div></div>
+  <div class="fh"><label>Informations à extraire <span id="wcount" class="mut"></span></label><input id="wq" placeholder="Filtrer les champs…"><button type="button" id="wp" title="Sélectionne destinataire, objet, statut, ouverture, clic, erreur…">${ic('mail')} Emailing</button></div>
+  <div class="flds" id="flds"><div class="empty">Chargement des champs…</div></div>
+  <div class="fh" style="margin-top:8px"><label style="margin:0">Ajouter un champ manuellement (chemin, ex. <code>email</code> ou <code>data.status</code>)</label><input id="wadd" placeholder="chemin" style="width:200px!important"><button type="button" id="wab">${ic('plus')}</button></div>
+  <div class="fa"><button type="button" onclick="cl()">Annuler</button><button class="p" id="wsave">Enregistrer</button></div></form>`,1);
+  const sync=()=>{document.querySelectorAll('#flds .fr').forEach(r=>{const p=r.dataset.p;if(r.querySelector('.ck').checked)S.cols[p]={label:r.querySelector('.lb').value,agg:r.querySelector('.ag').value};else delete S.cols[p]});$('#wcount').textContent='· '+Object.keys(S.cols).length+' sélectionné(s)'};
+  const guess=(p,s)=>/status|statut|state|etat|result|event|type|categ/i.test(p)?'group':(/amount|montant|price|prix|total|sent|envoy|count|nb|qty|qt/i.test(p)&&s!==''&&!isNaN(+s))?'sum':'none';
+  const AG=[['none','Afficher'],['group','Répartition'],['sum','Somme'],['avg','Moyenne'],['count','Compter']];
+  const draw=()=>{
+    const node=$('#wnode').value,sc=S.schema&&S.schema.nodes[node],list=sc?sc.paths.slice():[];
+    Object.keys(S.cols).forEach(p=>{if(!list.some(x=>x.path==p))list.push({path:p,sample:''})});
+    $('#flds').innerHTML=list.map(x=>{const c=S.cols[x.path];return `<div class="fr" data-p="${e(x.path)}"><input type="checkbox" class="ck"${c?' checked':''}><div><span class="mono">${e(x.path)}</span><small>${e(x.sample)}</small></div><input class="lb" placeholder="Libellé" value="${e(c?c.label:'')}"><select class="ag">${AG.map(a=>`<option value="${a[0]}"${(c?c.agg:guess(x.path,x.sample))==a[0]?' selected':''}>${a[1]}</option>`).join('')}</select></div>`}).join('')||`<div class="empty">${S.schema&&!Object.keys(S.schema.nodes).length?'Aucune exécution avec données trouvée : lancez le workflow une fois, ou ajoutez un champ manuellement.':'Choisissez un nœud.'}</div>`;
+    $('#wcount').textContent='· '+Object.keys(S.cols).length+' sélectionné(s)';
+  };
+  const load=async()=>{
+    $('#flds').innerHTML='<div class="empty">Chargement des champs…</div>';
+    const r=await api('n8n/schema?workflowId='+encodeURIComponent($('#ww').value));
+    if(r.error){$('#flds').innerHTML=alertBox('Erreur',e(r.error),'er');return}
+    S.schema=r;const names=Object.keys(r.nodes);$('#nl').innerHTML=names.map(n=>`<option value="${e(n)}">`).join('');
+    if(!$('#wnode').value||!r.nodes[$('#wnode').value]){const pick=names.find(n=>/mail|gmail|smtp|send|brevo|sendgrid|mailchimp|resend/i.test(n))||names[names.length-1]||'';if(pick&&!editId)$('#wnode').value=pick}
+    draw();
+  };
+  if(fromExec&&pre.node)$('#wnode').value=pre.node;
+  $('#ww').onchange=()=>{S.cols={};$('#wnode').value='';load()};
+  $('#wnode').onchange=()=>{sync();draw()};
+  $('#flds').onchange=sync;$('#flds').oninput=sync;
+  $('#wq').oninput=ev=>{const q=ev.target.value.toLowerCase();document.querySelectorAll('#flds .fr').forEach(r=>r.style.display=r.dataset.p.toLowerCase().includes(q)?'':'none')};
+  $('#wp').onclick=()=>{document.querySelectorAll('#flds .fr').forEach(r=>{const p=r.dataset.p;if(/mail|recipient|destinataire|to$|subject|sujet|objet|status|statut|open|click|bounce|error|erreur|campaign|campagne|sent/i.test(p)){r.querySelector('.ck').checked=true;if(/status|statut|open|click|bounce|event/i.test(p))r.querySelector('.ag').value='group'}});sync()};
+  $('#wab').onclick=()=>{const p=$('#wadd').value.trim();if(!p)return;sync();if(!S.cols[p])S.cols[p]={label:'',agg:'none'};$('#wadd').value='';draw()};
+  $('#wsave').onclick=async()=>{
+    sync();const sel=$('#ww'),name=$('#wn').value.trim()||('Suivi '+sel.selectedOptions[0].textContent),node=$('#wnode').value.trim();
+    if(!node){alert('Choisissez un nœud à suivre.');return}
+    const cols=Object.entries(S.cols).map(([path,c])=>({path,label:c.label,agg:c.agg}));
+    const b={name,workflow_id:sel.value,workflow_name:sel.selectedOptions[0].textContent.replace(/ \(inactif\)$/,''),node,mode:$('#wmode').value,cols,lim:+$('#wlim').value};
+    const r=editId?await api('trackers/'+editId,'PUT',b):await api('trackers','POST',b);
+    if(r.error){alert(r.error);return}
+    cl();await loadTabs();location.hash='#suivi/'+r.id;route();
+  };
+  load();
+}
+
+// ===== routeur =====
+async function route(){
+  const [h,a,b]=(location.hash||'#dash').slice(1).split('/');mark();
+  try{await V[h](a,b)}catch(err){M('Erreur','',`<div class="card">${e(err.message)}</div>`)}
+}
+function tt(){const n=document.documentElement.dataset.theme=='dark'?'light':'dark';document.documentElement.dataset.theme=n;localStorage.t=n;th();route()}
+function th(){const d=document.documentElement.dataset.theme=='dark';$('#tgi').innerHTML=ic(d?'sun':'moon');$('#tgt').textContent=d?'Mode clair':'Mode sombre'}
+addEventListener('hashchange',route);
+$('#setl').innerHTML=ic('set')+'<span>Paramètres</span>';th();
+Promise.all([api('config'),loadTabs()]).then(([c])=>{CFG=c;$('#co').textContent=c.company;$('#lg').textContent=(c.company||'C').trim()[0].toUpperCase();document.title=c.company+' · CRM';route()});
+</script></body></html>
